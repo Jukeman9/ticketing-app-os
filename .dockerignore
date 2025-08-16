@@ -1,0 +1,96 @@
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+docs/
+LICENSE
+README*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+.tox/
+htmlcov/
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+.ENV/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment Variables
+.env
+.env.*
+*.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Logs
+*.log
+logs/
+
+# Testing
+tests/
+test_*.py
+*_test.py
+fix_*.py
+process_*.py
+reprocess_*.py
+check_*.py
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+azure-pipelines.yml
+
+# Development
+Makefile
+docker-compose*.yml
+docker-compose*.yaml
+Dockerfile.dev
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Project specific
+analysis.md
+notes/
+TODO.md
+NOTES.md

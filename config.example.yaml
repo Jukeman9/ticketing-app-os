@@ -1,0 +1,29 @@
+email:
+  imap_host: imap.gmail.com
+  imap_port: 993
+  smtp_host: smtp.gmail.com
+  smtp_port: 465
+
+# Email alias to monitor for incoming tickets
+alias_to_fetch: your-support-email@example.com
+
+# How often to check for new emails (in seconds)
+poll_seconds: 60
+
+# LLM Configuration
+llm:
+  # Choose provider: 'litellm' or 'openrouter'
+  provider: litellm
+  
+  # LiteLLM configuration (for self-hosted or proxy)
+  litellm:
+    endpoint: http://localhost:4000/v1/
+    model: gpt-4o-mini
+  
+  # OpenRouter configuration (for direct API access)
+  openrouter:
+    endpoint: https://openrouter.ai/api/v1
+    model: anthropic/claude-3-haiku
+
+# Database path (SQLite)
+db_path: data/tickets.db
